@@ -1,0 +1,2 @@
+# Gerado a partir de pyproject.toml — use: pip install -e ".[dev]"
+-e .[dev]
